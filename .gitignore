@@ -1,0 +1,28 @@
+# Datasets
+data/
+*.csv
+*.parquet
+
+# Model checkpoints
+models/
+results/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment
+.env
